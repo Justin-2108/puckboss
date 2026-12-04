@@ -2626,9 +2626,10 @@
     "time": "19:30",
     "home": "Nürnberg Ice Tigers",
     "away": "Eisbären Berlin",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-04-1930-l-wen-frankfurt-k-lner-haie",
@@ -2643,9 +2644,10 @@
     "time": "19:30",
     "home": "Löwen Frankfurt",
     "away": "Kölner Haie",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 1,
+    "awayScore": 4,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-04-1930-adler-mannheim-grizzlys-wolfsburg",
@@ -2660,9 +2662,10 @@
     "time": "19:30",
     "home": "Adler Mannheim",
     "away": "Grizzlys Wolfsburg",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-04-1930-pinguins-bremerhaven-krefeld-pinguine",
@@ -2677,9 +2680,10 @@
     "time": "19:30",
     "home": "Pinguins Bremerhaven",
     "away": "Krefeld Pinguine",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 4,
+    "awayScore": 3,
+    "status": "finished",
+    "overtime": true
   },
   {
     "id": "regular-2026-12-04-1930-erc-ingolstadt-iserlohn-roosters",
@@ -2694,9 +2698,10 @@
     "time": "19:30",
     "home": "ERC Ingolstadt",
     "away": "Iserlohn Roosters",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 2,
+    "awayScore": 3,
+    "status": "finished",
+    "overtime": true
   },
   {
     "id": "regular-2026-12-04-1930-ehc-red-bull-m-nchen-schwenninger-wild-wings",
@@ -2711,9 +2716,10 @@
     "time": "19:30",
     "home": "EHC Red Bull München",
     "away": "Schwenninger Wild Wings",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-06-1400-augsburger-panther-erc-ingolstadt",
