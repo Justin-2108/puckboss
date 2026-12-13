@@ -3093,9 +3093,10 @@
     "time": "14:00",
     "home": "Eisbären Berlin",
     "away": "Krefeld Pinguine",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-13-1400-pinguins-bremerhaven-k-lner-haie",
@@ -3110,9 +3111,10 @@
     "time": "14:00",
     "home": "Pinguins Bremerhaven",
     "away": "Kölner Haie",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 5,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-13-1400-erc-ingolstadt-grizzlys-wolfsburg",
@@ -3127,9 +3129,10 @@
     "time": "14:00",
     "home": "ERC Ingolstadt",
     "away": "Grizzlys Wolfsburg",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-13-1630-l-wen-frankfurt-ehc-red-bull-m-nchen",
@@ -3144,9 +3147,10 @@
     "time": "16:30",
     "home": "Löwen Frankfurt",
     "away": "EHC Red Bull München",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 0,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-13-1630-adler-mannheim-n-rnberg-ice-tigers",
@@ -3161,9 +3165,10 @@
     "time": "16:30",
     "home": "Adler Mannheim",
     "away": "Nürnberg Ice Tigers",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 2,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-13-1630-straubing-tigers-schwenninger-wild-wings",
@@ -3178,9 +3183,10 @@
     "time": "16:30",
     "home": "Straubing Tigers",
     "away": "Schwenninger Wild Wings",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-13-1900-augsburger-panther-iserlohn-roosters",
