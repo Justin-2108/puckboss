@@ -3212,9 +3212,10 @@
     "time": "19:30",
     "home": "ERC Ingolstadt",
     "away": "Kölner Haie",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 4,
+    "awayScore": 0,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-18-1930-augsburger-panther-krefeld-pinguine",
