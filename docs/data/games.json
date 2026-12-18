@@ -3229,9 +3229,10 @@
     "time": "19:30",
     "home": "Augsburger Panther",
     "away": "Krefeld Pinguine",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 2,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-18-1930-eisb-ren-berlin-n-rnberg-ice-tigers",
@@ -3246,9 +3247,10 @@
     "time": "19:30",
     "home": "Eisbären Berlin",
     "away": "Nürnberg Ice Tigers",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 2,
+    "awayScore": 0,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-18-1930-adler-mannheim-l-wen-frankfurt",
@@ -3263,9 +3265,10 @@
     "time": "19:30",
     "home": "Adler Mannheim",
     "away": "Löwen Frankfurt",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 3,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-18-1930-iserlohn-roosters-ehc-red-bull-m-nchen",
@@ -3280,9 +3283,10 @@
     "time": "19:30",
     "home": "Iserlohn Roosters",
     "away": "EHC Red Bull München",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 4,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-18-1930-straubing-tigers-pinguins-bremerhaven",
@@ -3297,9 +3301,10 @@
     "time": "19:30",
     "home": "Straubing Tigers",
     "away": "Pinguins Bremerhaven",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-18-1930-grizzlys-wolfsburg-schwenninger-wild-wings",
@@ -3314,9 +3319,10 @@
     "time": "19:30",
     "home": "Grizzlys Wolfsburg",
     "away": "Schwenninger Wild Wings",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-20-1400-k-lner-haie-adler-mannheim",
