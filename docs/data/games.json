@@ -3332,9 +3332,10 @@
     "time": "14:00",
     "home": "Kölner Haie",
     "away": "Adler Mannheim",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 2,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": true
   },
   {
     "id": "regular-2026-12-20-1400-eisb-ren-berlin-erc-ingolstadt",
@@ -3349,9 +3350,10 @@
     "time": "14:00",
     "home": "Eisbären Berlin",
     "away": "ERC Ingolstadt",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 4,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-20-1400-augsburger-panther-pinguins-bremerhaven",
@@ -3366,9 +3368,10 @@
     "time": "14:00",
     "home": "Augsburger Panther",
     "away": "Pinguins Bremerhaven",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 2,
+    "status": "finished",
+    "overtime": true
   },
   {
     "id": "regular-2026-12-20-1630-n-rnberg-ice-tigers-straubing-tigers",
@@ -3383,9 +3386,10 @@
     "time": "16:30",
     "home": "Nürnberg Ice Tigers",
     "away": "Straubing Tigers",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 1,
+    "awayScore": 0,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-20-1630-ehc-red-bull-m-nchen-krefeld-pinguine",
@@ -3400,9 +3404,10 @@
     "time": "16:30",
     "home": "EHC Red Bull München",
     "away": "Krefeld Pinguine",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 0,
+    "awayScore": 0,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-20-1630-schwenninger-wild-wings-iserlohn-roosters",
@@ -3417,9 +3422,10 @@
     "time": "16:30",
     "home": "Schwenninger Wild Wings",
     "away": "Iserlohn Roosters",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 0,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-20-1900-l-wen-frankfurt-grizzlys-wolfsburg",
