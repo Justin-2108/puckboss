@@ -3386,8 +3386,8 @@
     "time": "16:30",
     "home": "Nürnberg Ice Tigers",
     "away": "Straubing Tigers",
-    "homeScore": 1,
-    "awayScore": 0,
+    "homeScore": 4,
+    "awayScore": 2,
     "status": "finished",
     "overtime": false
   },
@@ -3404,7 +3404,7 @@
     "time": "16:30",
     "home": "EHC Red Bull München",
     "away": "Krefeld Pinguine",
-    "homeScore": 0,
+    "homeScore": 2,
     "awayScore": 0,
     "status": "finished",
     "overtime": false
@@ -3422,8 +3422,8 @@
     "time": "16:30",
     "home": "Schwenninger Wild Wings",
     "away": "Iserlohn Roosters",
-    "homeScore": 0,
-    "awayScore": 1,
+    "homeScore": 4,
+    "awayScore": 2,
     "status": "finished",
     "overtime": false
   },
@@ -3440,9 +3440,10 @@
     "time": "19:00",
     "home": "Löwen Frankfurt",
     "away": "Grizzlys Wolfsburg",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 4,
+    "awayScore": 4,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-23-1930-k-lner-haie-augsburger-panther",
