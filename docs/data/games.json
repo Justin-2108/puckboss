@@ -3440,10 +3440,10 @@
     "time": "19:00",
     "home": "Löwen Frankfurt",
     "away": "Grizzlys Wolfsburg",
-    "homeScore": 4,
+    "homeScore": 5,
     "awayScore": 4,
     "status": "finished",
-    "overtime": false
+    "overtime": true
   },
   {
     "id": "regular-2026-12-23-1930-k-lner-haie-augsburger-panther",
