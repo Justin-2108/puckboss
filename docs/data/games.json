@@ -3491,9 +3491,9 @@
     "home": "Krefeld Pinguine",
     "away": "Grizzlys Wolfsburg",
     "homeScore": 5,
-    "awayScore": 5,
+    "awayScore": 6,
     "status": "finished",
-    "overtime": false
+    "overtime": true
   },
   {
     "id": "regular-2026-12-23-1930-adler-mannheim-straubing-tigers",
@@ -3508,7 +3508,7 @@
     "time": "19:30",
     "home": "Adler Mannheim",
     "away": "Straubing Tigers",
-    "homeScore": 2,
+    "homeScore": 4,
     "awayScore": 1,
     "status": "finished",
     "overtime": false
@@ -3526,10 +3526,10 @@
     "time": "19:30",
     "home": "Pinguins Bremerhaven",
     "away": "ERC Ingolstadt",
-    "homeScore": 3,
-    "awayScore": 1,
+    "homeScore": 5,
+    "awayScore": 4,
     "status": "finished",
-    "overtime": false
+    "overtime": true
   },
   {
     "id": "regular-2026-12-23-1930-iserlohn-roosters-eisb-ren-berlin",
@@ -3545,9 +3545,9 @@
     "home": "Iserlohn Roosters",
     "away": "Eisbären Berlin",
     "homeScore": 2,
-    "awayScore": 2,
+    "awayScore": 3,
     "status": "finished",
-    "overtime": false
+    "overtime": true
   },
   {
     "id": "regular-2026-12-23-1930-ehc-red-bull-m-nchen-schwenninger-wild-wings",
@@ -3562,8 +3562,8 @@
     "time": "19:30",
     "home": "EHC Red Bull München",
     "away": "Schwenninger Wild Wings",
-    "homeScore": 3,
-    "awayScore": 1,
+    "homeScore": 4,
+    "awayScore": 2,
     "status": "finished",
     "overtime": false
   },
