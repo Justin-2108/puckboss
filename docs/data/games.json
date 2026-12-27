@@ -3612,10 +3612,10 @@
     "time": "16:30",
     "home": "Pinguins Bremerhaven",
     "away": "Iserlohn Roosters",
-    "homeScore": 2,
-    "awayScore": 1,
+    "homeScore": 3,
+    "awayScore": 2,
     "status": "finished",
-    "overtime": false
+    "overtime": true
   },
   {
     "id": "regular-2026-12-27-1630-erc-ingolstadt-ehc-red-bull-m-nchen",
@@ -3631,7 +3631,7 @@
     "home": "ERC Ingolstadt",
     "away": "EHC Red Bull München",
     "homeScore": 2,
-    "awayScore": 4,
+    "awayScore": 5,
     "status": "finished",
     "overtime": false
   },
@@ -3648,8 +3648,8 @@
     "time": "16:30",
     "home": "Straubing Tigers",
     "away": "Krefeld Pinguine",
-    "homeScore": 5,
-    "awayScore": 1,
+    "homeScore": 7,
+    "awayScore": 2,
     "status": "finished",
     "overtime": false
   },
@@ -3666,9 +3666,10 @@
     "time": "19:00",
     "home": "Löwen Frankfurt",
     "away": "Kölner Haie",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 3,
+    "awayScore": 1,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2026-12-29-1930-k-lner-haie-ehc-red-bull-m-nchen",
