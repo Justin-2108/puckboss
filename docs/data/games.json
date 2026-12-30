@@ -3765,9 +3765,10 @@
     "time": "19:30",
     "home": "ERC Ingolstadt",
     "away": "Iserlohn Roosters",
-    "homeScore": null,
-    "awayScore": null,
-    "status": "scheduled"
+    "homeScore": 1,
+    "awayScore": 0,
+    "status": "finished",
+    "overtime": false
   },
   {
     "id": "regular-2027-01-02-1800-iserlohn-roosters-k-lner-haie",
